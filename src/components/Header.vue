@@ -50,6 +50,11 @@ div(:class="{'fixed-top-padding': fixedTopMenu}")
             icon(name="chart-pie")
             | Time report
 
+        b-nav-item(href="/pages/time-report/timeline.html")
+          div.px-2.px-lg-1
+            icon(name="stream")
+            | Timeline V2
+
       // Brand on large screens (centered)
       b-navbar-nav.abs-center.d-none.d-lg-block
         b-navbar-brand(to="/" style="background-color: transparent;")
