@@ -44,6 +44,12 @@ div(:class="{'fixed-top-padding': fixedTopMenu}")
             icon(name="stopwatch")
             | Stopwatch
 
+        // Report page of aw-watcher-claude, served by aw-server as a custom static page
+        b-nav-item(href="/pages/time-report/")
+          div.px-2.px-lg-1
+            icon(name="chart-pie")
+            | Time report
+
       // Brand on large screens (centered)
       b-navbar-nav.abs-center.d-none.d-lg-block
         b-navbar-brand(to="/" style="background-color: transparent;")
